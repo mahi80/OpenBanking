@@ -1,13 +1,13 @@
 # Open Banking & Financial API Security Platform
 
-> An India-first, globally extensible reference architecture for consent-driven financial data sharing, FAPI-grade API security, partner onboarding, API lifecycle governance, and continuous threat detection.
+> A jurisdiction-aware enterprise reference platform spanning Open Banking/API integration, AI and advanced analytics, and enterprise data management.
 
 **Status:** Architecture / foundation phase  
 **Repository intent:** Enterprise reference implementation and architect-level demonstrator. This is not a licensed bank, Account Aggregator, payment system, or regulatory certification.
 
 ## Vision
 
-Build a secure, observable and interoperable Open Banking platform that demonstrates how banks and regulated ecosystem participants can expose financial capabilities to approved third parties without weakening customer privacy, consent, or operational controls.
+Build a secure, observable and interoperable platform that demonstrates how regulated financial participants can expose approved services, govern enterprise data, and deliver AI-assisted insight without weakening customer privacy, consent or operational controls.
 
 The platform will cover:
 
@@ -19,6 +19,10 @@ The platform will cover:
 - Financial data APIs and participant-specific adapters.
 - Tamper-evident audit trails, security telemetry and operational observability.
 - Conformance, contract, resilience, privacy and adversarial security testing.
+
+## Jurisdictional boundary
+
+The target role and platform vision include UAE banking/Open Finance considerations as well as the India Account Aggregator ecosystem. These must be treated as separate regulatory and technical profiles, not merged into one assumed standard. UAE applicability must be assessed against the current Central Bank framework and the actual regulated entity, product and participant role. India AA obligations and FIP/FIU/AA roles must be modelled separately.
 
 ## Important India-specific boundary
 
@@ -109,6 +113,12 @@ Keep the domain architecture independent of vendors. A practical reference deplo
 
 These are candidate technologies, not decisions to adopt every product. Avoid premature microservices and avoid building a custom authorisation server or cryptographic protocol.
 
+## Alignment to the Technical Lead — Open Banking, AI & Data role
+
+The project explicitly demonstrates the three core pillars in the role: Open Banking/API integration; AI, ML, GenAI, LLM and RAG; and enterprise data architecture, quality and metadata management. Supporting capabilities include security/privacy, data warehousing and ETL/ELT, cloud architecture, Power BI/BI, SQL/Python and DevOps.
+
+See [Architecture](docs/ARCHITECTURE.md), [Threat Model](docs/THREAT_MODEL.md), [Roadmap](docs/ROADMAP.md), [Security Controls](docs/SECURITY_CONTROLS.md), [Test Strategy](docs/TEST_STRATEGY.md), and [Regulatory & Standards Register](docs/REGULATORY_AND_STANDARDS.md).
+
 ## Delivery roadmap
 
 | Phase | Outcome |
@@ -157,4 +167,4 @@ Start with a threat model and executable security requirements. Do not begin by 
 
 ---
 
-**Current state:** This repository currently contains the architecture charter only. Implementation, security validation, conformance and production readiness remain future work.
+**Current state:** Architecture charter, detailed architecture, threat model, JD-aligned roadmap, security controls, test strategy and regulatory research register are committed. Runtime implementation, security validation, ecosystem conformance and production readiness remain future work.
